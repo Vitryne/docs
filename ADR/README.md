@@ -85,8 +85,9 @@ por isso não aparece no índice.
 | [ADR-055](ADR-055-representacao-de-valores-monetarios.md) | Representar valores monetários em reais com duas casas decimais no banco e na API, sem arredondamento implícito | Aceita | Back-end |
 | [ADR-056](ADR-056-concorrencia-no-checkout-com-bloqueio-pessimista-e-token-de-revisao.md) | Confirmar o checkout com bloqueio pessimista do usuário e das variações, e com um token que garante os valores da revisão | Aceita | Back-end |
 | [ADR-057](ADR-057-imagens-no-cloudinary-com-upload-pelo-backend.md) | Guardar as imagens no Cloudinary, enviadas pelo back-end e registradas no banco para limpeza das sem uso | Proposta | Back-end |
+| [ADR-058](ADR-058-pedidos-em-tempo-real-com-server-sent-events.md) | Usar Server-Sent Events para avisar o portal do lojista sobre pedidos novos e mudanças de status | Aceita | Back-end |
 
-Próximo ID livre: **ADR-058**.
+Próximo ID livre: **ADR-059**.
 
 ## Fila de decisões ainda não registradas
 
@@ -96,7 +97,6 @@ Próximo ID livre: **ADR-058**.
 | --- | --- | --- |
 | Escala de 1M escritas para 2M leituras | Exigência do regulamento; define estratégia de cache, réplica de leitura e índices | Regulamento, requisito (d) |
 | Cache | Redis aparecia na stack do `docs/README.md`, corrigida na ETI-390, e não existe no `pom.xml`; decidir se entra, onde e com que política de invalidação | Regulamento, requisito (d) |
-| Websocket | Exigência do regulamento: pelo menos um caso de uso; falta escolher qual — acompanhamento de pedido é o candidato natural | Regulamento, requisito (e) |
 | Integração de pagamento | Exigência do regulamento em ambiente de homologação. O checkout usa pagamento simulado (ADR-054); falta escolher o gateway e integrá-lo, com PIX previsto no produto | Regulamento, requisito (f), ADR-054 |
 | Plataforma de deploy do back-end | O front-end publica na Vercel (ADR-035). Falta o back-end: a ADR-021 já cita o Render como destino, sem decisão registrada | Regulamento, requisito (g) |
 | Estratégia de testes automatizados | Exigência do regulamento: unitários e de integração. O back-end tem testes unitários e de contexto Spring, que rodam no CI em todo PR (ADR-044), mas nenhum teste de integração com banco. Front e mobile não têm teste | ETI-123, ETI-159, ETI-160, ETI-388 |
