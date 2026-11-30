@@ -71,7 +71,7 @@ As decisões técnicas do projeto estão registradas como ADRs (Architecture Dec
 | Gabriel Rodrigues | Líder de DevOps | Frontend · DevOps |
 | Henrique Pacheco Alves | Líder Técnico Frontend | Frontend · Backend |
 | Hugo Zuin | Product Owner | Documentação · Governança · UI/UX |
-| Igor Costa | Membro | Frontend · Documentação |
+| Igor Costa | Membro | Backend · Frontend · Documentação |
 | João Ehlers | Líder Técnico Backend | Backend |
 | Leonardo Xavier | Líder Técnico Mobile | Mobile · Documentação |
 
